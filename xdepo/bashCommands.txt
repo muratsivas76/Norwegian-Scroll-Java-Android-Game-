@@ -1,0 +1,12 @@
+# Önce process'leri temizle:
+ps aux | grep java    # Hangileri çalışıyor gör
+pkill -f java         # Java'ları kapat
+pkill -u $USER        # Kullanıcı process'lerini temizle
+
+# Sonra sistem kontrolü yap:
+sync                  # Disk yazmalarını tamamla
+systemctl --failed    # Hatalı servisleri gör
+journalctl -p 3 -xb   # Sistem hatalarını kontrol et
+
+# En son kapat:
+systemctl poweroff

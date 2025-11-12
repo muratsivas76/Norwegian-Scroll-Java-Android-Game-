@@ -1,0 +1,15 @@
+rm -fv *.keystore*
+rm -fv bin/classes.dex
+rm -rfv tool
+rm -rfv assets
+rm -rfv bin
+rm -rfv libs
+rm -rfv obj
+rm -rfv res
+rm -rfv src
+rm -fv howto_lin.txt
+rm -fv clean.sh
+rm -fv control.sh
+rm -fv kstore.sh
+rm -fv make.sh
+rm -fv AndroidManifest.xml
